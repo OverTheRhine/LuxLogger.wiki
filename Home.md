@@ -3,6 +3,7 @@ Welcome to the LuxLogger wiki!
 How to use it..
 
 Functionality is controlled by dedicated DIP Switch (4 Bit)
+
 1 ON: Connected to USB serial (mandatory). Will start deleting all stored files from SD card once the terminal program connects to the µC.
   OFF: No action.
 2 ON: Connected to USB serial (mandatory). Will start reading directory information from SD card once the terminal program connects to the µC.
