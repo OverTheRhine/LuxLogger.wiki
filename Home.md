@@ -1,6 +1,6 @@
-Welcome to the LuxLogger wiki!
+# Welcome to the LuxLogger wiki!
 
-How to use it..
+## How to use it
 
 Functionality is controlled by dedicated DIP Switch (4 Bit)
 
@@ -21,3 +21,7 @@ Functionality is controlled by dedicated DIP Switch (4 Bit)
 4 OFF: Will stop the logging process.
 
 Logic: Switch 1, 2, 3 will take effect only while running setup() e.g. after reset.
+
+## Next steps and ideas
+
+* Reading broadband and IR sensor separately and storing their data in a file
