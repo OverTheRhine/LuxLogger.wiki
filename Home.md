@@ -2,7 +2,9 @@
 
 ## How to use it
 
-Functionality is controlled by dedicated DIP Switch (4 Bit)
+Functionality is controlled by dedicated 4 DIP switches which are tied to 4 digital ports of the 32u4.
+
+Some DIP switch settings can be combined.
 
 1 ON: Connected to USB serial (mandatory). Will start deleting all stored files from SD card once the terminal program connects to the µC.
 
