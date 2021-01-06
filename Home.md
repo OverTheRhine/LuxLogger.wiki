@@ -26,4 +26,4 @@ Logic: Switch 1, 2, 3 will take effect only while running setup() e.g. after res
 
 ## Next steps and ideas
 
-* Reading broadband and IR sensor separately and storing their data in a file
+* Reading broadband and IR sensor separately and storing data in a file. Done.
